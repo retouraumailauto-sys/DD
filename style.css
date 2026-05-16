@@ -1,0 +1,123 @@
+/* --- Styles de base pour toute la page --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    height: 100vh; /* Toute la hauteur de l'écran */
+    display: flex;
+    flex-direction: column; /* Aligne le corps, le main, le footer verticalement */
+    justify-content: space-between; /* Pousse le footer tout en bas */
+}
+
+/* --- Le Logo (en haut à gauche) --- */
+/* La grande barre qui contient tous les logos */
+.bandeau-logos {
+    display: flex;          /* Active l'alignement horizontal */
+    justify-content: space-around; /* Espace les logos uniformément sur toute la ligne */
+    align-items: center;    /* Centre les logos verticalement les uns par rapport aux autres */
+    padding: 10px 20px;     /* Ajoute un peu d'espace en haut et sur les côtés */
+    background-color: white; /* Optionnel : fond blanc pour bien voir les logos */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Style commun pour tous les logos du haut */
+.logo, .logo-secondaire {
+    height: 50px;           /* On fixe une hauteur commune pour que ce soit harmonieux */
+    width: auto;            /* La largeur s'adapte pour ne pas déformer */
+    max-width: 15%;         /* Empêche un logo d'être trop gros et de pousser les autres */
+}
+
+.logo-centre {
+    width: 160px; /* Logo plus grand centré dans la page */
+    height: auto;
+    margin: 0 auto 25px;
+    display: block;
+}
+
+/* Logo pdf */
+.image-illustration {
+    width: 80px; 
+    height: auto;
+    margin-top: 10px;    
+    margin-bottom: 15px; 
+}
+
+/* --- Le Contenu Central (le 'main') --- */
+.contenu-central {
+    display: flex;
+    flex-direction: column; /* Contenu aligné verticalement */
+    align-items: center; /* Centre horizontalement TOUT le contenu central */
+    flex-grow: 1; /* Occupe tout l'espace disponible entre le logo et le footer */
+    justify-content: center; /* Centre le formulaire verticalement */
+}
+
+.texte-bienvenue {
+    font-size: 1.1rem;      /* Une taille de texte agréable */
+    color: #2c3e50;         /* Un bleu-gris foncé professionnel */
+    margin-bottom: 10px;     /* Très peu d'espace avec le titre juste en dessous */
+    font-weight: 300;       /* Une écriture un peu plus fine */
+    text-align: center;     /* Assure le centrage du texte */
+    font-family: Arial, sans-serif;
+}
+
+.titre-campagne {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* --- Le Formulaire --- */
+.formulaire {
+    display: flex;          /* 1. Active le mode Flexbox (le moteur de rangement) */
+    flex-direction: column; /* 2. Force l'alignement en COLONNE (vertical) */
+
+    gap: 20px; /* Espace régulier entre les champs */
+    width: 300px; /* Largeur fixe du formulaire */
+}
+
+.champ-form {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* --- NOUVEAU : Style pour les titres au-dessus des champs --- */
+.Groupe-champs {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; /* Aligne "E-mail" et "Mot de passe" à gauche */
+    gap: 5px;                /* Espace entre le titre et la case */
+    width: 100%;             /* Prend toute la largeur du formulaire */
+}
+
+.E-mail, .motDePasse {
+    font-size: 14px;
+    font-weight: bold;
+    color: #475569;
+    margin-bottom: 2px;
+}
+
+.bouton-envoyer {
+    background-color: #2e70cc; /* Bleu de Microsoft */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease; /* Effet de transition au survol */
+}
+
+.bouton-envoyer:hover {
+    background-color: #2e70cc; /* Bleu plus foncé au survol */
+}
+
+/* --- Le Pied de Page (Footer) --- */
+.pied-de-page {
+    text-align: center;
+    background-color: #eee;
+    padding: 15px;
+    color: #555;
+    font-size: 0.9rem; /* Un peu plus petit */
+}

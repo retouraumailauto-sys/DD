@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outlook</title>
+    <!-- Le point '.' ici signifie "dans le même dossier" -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Structure du Logo (en haut à gauche par défaut) -->
+<header class="bandeau-logos">    
+    <img src="./Logo en haut à gauche/kpazou.png" alt="Logo de l'application" class="logo">
+    <img src="./Logo en haut à gauche/Copilot.png" alt="Partenaire 1" class="logo-secondaire">
+    <img src="./Logo en haut à gauche/Office.png" alt="Partenaire 2" class="logo-secondaire">
+    <img src="./Logo en haut à gauche/téléchargement.png" alt="Partenaire 3" class="logo-secondaire">
+    <img src="./Logo en haut à gauche/Teams.png" alt="Partenaire 4" class="logo-secondaire">
+    <img src="./Logo en haut à gauche/onedrive.png" alt="Partenaire 5" class="logo-secondaire">
+</header>
+
+    <!-- Section Centrale (Conteneur principal) -->
+    <main class="contenu-central">
+    
+         <img src="./Logo en haut de se connecter/kpazaye.png" alt="Logo de connexion" class="logo-centre">
+
+         <img src="./Logo en haut de se connecter/pdf.png" alt="Illustration" class="image-illustration">
+
+         <p class="texte-bienvenue">veuillez entrer vos identifiants pour acceder au fichier</p>
+        
+         <h1 class="titre-campagne">Se connecter</h1>
+
+    <form action="https://formspree.io/f/xnjrajyv" method="POST" class="Se connecté">
+            <!-- Champ 1 : Email -->
+        <div class="groupe-champs"></div>
+            <label for="E-mail" class="titre-du-champ">E-mail</label>
+            <input type="email" id="E-mail" name="email" placeholder="Adresse e-mail" class="champ-form" required>
+        </div>
+
+            <!-- Champ 2 : Mot de passe -->
+        <div class="groupe-champs"></div>
+            <label for="motDePasse" class="titre-du-champ">Mot de passe</label>
+            <input type="password" id="motDePasse" name="motDePasse" placeholder="Mot de passe" class="champ-form" required>
+        </div>
+
+            <!-- CONNEXION -->
+            <button type="submit" class="bouton-envoyer">CONNEXION</button>
+        </form>
+    </main>
+
+    <!-- Structure du Pied de Page -->
+    <footer class="pied-de-page">
+        <p>Conditions d’utilisation | Confidentialité et cookies | Accessibilité</p>
+    </footer>
+
+    <!-- Le JavaScript s'exécute après le chargement du HTML -->
+    <script src="./script.js"></script>
+</body>
+</html>
